@@ -29,12 +29,11 @@ This is **not** an opportunity for you to **advertise** your product or brand, b
 ## Topics
 While we accept any technical topic, we are also explicitly on the look out for additionally:
 
-* Molt* Security Issues
+* Pyschology of using LLMs
 * Energy and environment impacts of running a datacenter, datacenter technical operations
 * Building hardware at scale — cleanrooms, silicon chip manufacturing
 * (PQC) Quantum cryptography — how it's actually relevant for today (or not)
 * Struggles or complete failures of using feature flags
-* What's boring in building LLMs - Architecture, Tech Stack, Process
 * Software controlled manufacturing at scale, especially for GPUs/CPUs
 * Software Formal Verification in production environments
 * How some frameworks can be flawed by design and challenges building frameworks
