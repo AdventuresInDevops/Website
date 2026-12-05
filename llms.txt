@@ -43,6 +43,8 @@ Sponsorship starts at $780/episode or $620/episode for a 4-episode commitment. A
 
 ## Episodes
 
+- [Using AI to do the thing that scales](https://adventuresindevops.com/episodes/289-automating-waste-with-ai.md) — Eugene Cheah reveals just how they are making open source models more accessible. (2026-12-04)
+  transcript: https://links.adventuresindevops.com/storage/episodes/289/transcript.txt
 - [CAPTCHAs are the best Turing test](https://adventuresindevops.com/episodes/288-captcha-turning-test-robotic-process-automation.md) — Suchintan Singh questions what it means to be human on the web, tackling bot ethics, CAPTCHA, and why billions of websites still lack proper APIs. (2026-11-20)
   transcript: https://links.adventuresindevops.com/storage/episodes/288/transcript.txt
 - [The Engineering Scoreboard and an Addiction to Speed](https://adventuresindevops.com/episodes/287-engineering-scoreboard-code-reviews-speed-addiction.md) — Justin Abrahms breaks down why engineering scoreboards matter, the need for intentional code reviews, and the hidden danger when speed becomes an addiction. (2026-10-23)
