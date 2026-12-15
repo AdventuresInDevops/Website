@@ -88,6 +88,7 @@ The DevOps Adventures Podcast is your chance to connect with a thriving communit
 1. **Who are you**
 1. **Your LinkedIn Profile link**
 1. **Relevant Topics that fit the above requirements**
+1. **Recent examples of those topics within your own company or from your customers**
 
 import { SchedulingContactButton } from '@site/src/components/contactButton';
 
