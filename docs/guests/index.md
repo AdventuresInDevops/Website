@@ -92,5 +92,8 @@ The DevOps Adventures Podcast is your chance to connect with a thriving communit
 1. **Recent examples of those topics within your own company or from your customers**
 
 import { SchedulingContactButton } from '@site/src/components/contactButton';
+import LlmGuestRequirements from '@site/src/components/llmGuestRequirements';
 
 <SchedulingContactButton />
+
+<LlmGuestRequirements />

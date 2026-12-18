@@ -3,6 +3,7 @@
 import type { LoadContext, Plugin } from '@docusaurus/types';
 import * as fs from 'fs';
 import * as path from 'path';
+import { getLlmGuestRequirementsMarkdown } from '../components/llmGuestRequirements/requirements';
 
 // ---------------------------------------------------------------------------
 // MDX Stripper
@@ -63,6 +64,11 @@ function stripMdxContent(raw: string): string {
         const isStyledHtml
           = (tag === 'div' || tag === 'a' || tag === 'span')
           && (trimmed.includes('className=') || trimmed.includes('style='));
+
+        if (tag === 'LlmGuestRequirements') {
+          output.push(getLlmGuestRequirementsMarkdown());
+          continue;
+        }
 
         if (isComponent || isStyledHtml) {
           // Wrapper block: strip the outer tag but keep inner markdown content
@@ -217,6 +223,8 @@ Adventures in DevOps is a weekly technical podcast hosted by Warren Parad and Wi
 
 We look for senior practitioners — principal engineers, architects, engineering managers, directors, and CTOs — with real experience and opinionated takes. Topics should be technical and practitioner-focused. No product pitches. Details: ${SITE_URL}/docs/guests/
 
+${getLlmGuestRequirementsMarkdown('###')}
+
 ## Sponsor the Show
 
 Sponsorship starts at $780/episode or $620/episode for a 4-episode commitment. Audience is technical; pitches should be technical. Details: ${SITE_URL}/docs/sponsorship/
@@ -320,7 +328,8 @@ ${description ? `**Description:** ${description}\n` : ''}
 ${cleanBody}
 `;
 
-    const mdFilePath = path.join(outDir, `${permalink}.md`);
+    // Doc index pages have permalinks ending in "/", which would otherwise produce "/docs/guests/.md"
+    const mdFilePath = path.join(outDir, `${permalink.replace(/\/$/, '')}.md`);
     await fs.promises.mkdir(path.dirname(mdFilePath), { recursive: true });
     await fs.promises.writeFile(mdFilePath, mdContent, 'utf-8');
     written++;
