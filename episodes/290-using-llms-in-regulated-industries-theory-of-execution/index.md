@@ -1,5 +1,5 @@
 ---
-title: "The theory of execution"
+title: "The Theory of Execution"
 description: "Using LLMs in regulated industries without burning out or drowning in unreviewable code"
 image: ./post.jpg
 date: 2026-12-18
