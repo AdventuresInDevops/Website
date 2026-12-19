@@ -29,6 +29,7 @@ This is **not** an opportunity for you to **advertise** your product or brand, b
 ## Topics
 While we accept any technical topic, we are also explicitly on the look out for additionally:
 
+* Any cryptography that applies at any scale to technology companies
 * Pyschology of using LLMs
 * Energy and environment impacts of running a datacenter, datacenter technical operations
 * Building hardware at scale — cleanrooms, silicon chip manufacturing
