@@ -1,4 +1,4 @@
-# The theory of execution
+# The Theory of Execution
 
 **Date:** 2026-12-18
 **URL:** https://adventuresindevops.com/episodes/290-using-llms-in-regulated-industries-theory-of-execution
