@@ -16,7 +16,7 @@ import BrandImage from './brand.jpg';
 
 Everyone is getting crushed by code, and nobody actually knows what to do with all of it, especially when the next generation isn't getting the experience to bail us out. Enterprise token-maxing quotas and AI-generated PRs are creating a burnout factory while eroding the habits that make great engineers. Here, Warren refuses to buy the hype that engineers can take their hands off the wheel. So how concerned should we be when LLMs flood regulated systems with unreviewed code, and who actually survives when the mental model breaks down?
 
-In this episode, you'll hear from Alan McGregor, author of The Pragmatic CTO and CTO at environmental remediation company Liora, who shows why LLM prototypes belong in discovery while regulated unit conversions, battle scars, and your own code reviews remain non-negotiable.
+In this episode, you'll hear from Allan MacGregor, author of The Pragmatic CTO and CTO at environmental remediation company Liora, who shows why LLM prototypes belong in discovery while regulated unit conversions, battle scars, and your own code reviews remain non-negotiable.
 
 As it turns out, the answer start with "theory of execution". A mental architecture model heads that disappears when teams outsource both thinking and coding. We push back on stacked PRs, formal verification, and whether a single engineer can really own more than 100,000 lines of code before complexity crushes them. As well as trading war stories over long pull requests, Gas Town, and a Monday GitHub Actions loop that distills team review comments CICD checks. Curiosity and career-switchers still stand out, yet constant review-mode fatigue threatens to drive a wave of engineers out of the field.
 
